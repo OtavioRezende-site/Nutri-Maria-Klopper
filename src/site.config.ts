@@ -1,4 +1,5 @@
-const mariaPhotoUrl = 'https://ugc.production.linktr.ee/b6b8a085-bb0c-40c6-a7d9-e2e875dbed2c_20250302-161955807-iOS.jpeg?io=true&size=avatar-v3_0';
+import mariaPhotoImg from './assets/images/retrato-maria-klopper-site.jpg';
+const mariaPhotoUrl = mariaPhotoImg;
 // Foto de Maria Klopper: ver mariaPhotoUrl acima.
 // Foto de Maria Klopper: ver mariaPhotoUrl acima.
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
