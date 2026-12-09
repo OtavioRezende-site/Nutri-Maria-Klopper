@@ -1,6 +1,6 @@
-import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
-import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
+const mariaPhotoUrl = 'https://ugc.production.linktr.ee/b6b8a085-bb0c-40c6-a7d9-e2e875dbed2c_20250302-161955807-iOS.jpeg?io=true&size=avatar-v3_0';
+// Foto de Maria Klopper: ver mariaPhotoUrl acima.
+// Foto de Maria Klopper: ver mariaPhotoUrl acima.
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -314,46 +314,46 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 
 export const siteConfig: SiteConfig = {
   professional: {
-    name: 'Marina Duarte',
-    shortName: 'Marina Duarte',
-    title: 'Nutricionista Clínica e Esportiva',
+    name: 'Maria Klopper',
+    shortName: 'Maria Klopper',
+    title: 'Nutricionista Materno-Infantil',
     registration: '',
-    cityTag: 'Atendimento Presencial e Online',
+    cityTag: 'Atendimento online · Nutrição materno-infantil',
     bio: {
       eyebrow: 'Apresentação',
-      heading: 'Conheça Marina Duarte',
-      lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
+      heading: 'Conheça Maria Klopper',
+      lead: 'Introdução alimentar, seletividade e rotina com ciência, escuta e respeito à realidade da sua família.',
       paragraphs: [
-        'O trabalho de Marina Duarte parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'Nutricionista materno-infantil, especializada em Pediatria Nutricional (UFRJ) e Nutritional Therapist (NTOI, Irlanda).',
+        'Atua com introdução alimentar, seletividade alimentar, nutrição infantil e rotina alimentar da família, com atendimento online.', 'Seu trabalho é ajudar famílias a construírem uma relação leve e saudável com a comida — sem pressão, sem culpa e sem radicalismo.', 'Seu trabalho é ajudar famílias a construírem uma relação leve e saudável com a comida — sem pressão, sem culpa e sem radicalismo.',
       ],
       pillars: [
         {
-          label: 'Escuta individualizada',
-          description: 'Atenção ao histórico alimentar, rotina de descanso, sinais do corpo e preferências.',
+          label: 'Introdução alimentar',
+          description: 'O início da alimentação do bebê com segurança, no tempo certo e sem pressa.',
         },
         {
-          label: 'Possibilidade prática',
-          description: 'Caminhos pensados para funcionar em casa, no trabalho e na prática esportiva.',
+          label: 'Seletividade alimentar',
+          description: 'Estratégias práticas para ampliar o repertório alimentar da criança, sem batalha na hora das refeições.',
         },
         {
-          label: 'Relação com a comida',
-          description: 'Orientação equilibrada, sem extremismos e com clareza para escolher com autonomia.',
+          label: 'Nutrição infantil e rotina',
+          description: 'Rotina alimentar, lanches e organização da alimentação da família no dia a dia.',
         },
       ],
     },
     portrait: {
-      src: portraitMarinaImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Marina Duarte em ambiente claro de consultório.',
+      src: mariaPhotoUrl,
+      alt: 'Retrato de Maria Klopper, nutricionista materno-infantil.',
       objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Marina Duarte.',
+      caption: 'Maria Klopper — Nutricionista Materno-Infantil',
     },
   },
   brand: {
     logo: {
-      wordmark: 'Marina Duarte',
-      monogram: 'MD',
-      descriptor: 'Nutricionista Clínica e Esportiva',
+      wordmark: 'Maria Klopper',
+      monogram: 'MK',
+      descriptor: 'Nutricionista Materno-Infantil',
     },
     colors: {
       warmWhite: '#F7F5EF',
@@ -368,12 +368,12 @@ export const siteConfig: SiteConfig = {
     },
   },
   hero: {
-    identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    identification: 'Maria Klopper • Nutricionista Materno-Infantil',
+    headline: 'A alimentação do seu filho com leveza e segurança.',
     subheadline:
-      'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
+      'Acompanhamento nutricional materno-infantil para introdução alimentar, seletividade e rotina — com escuta, ciência e respeito à realidade da sua família.',
     primaryCta: {
-      label: 'Agendar minha consulta',
+      label: 'Agendar uma conversa',
       href: '#pre-contato',
     },
     secondaryCta: {
@@ -381,7 +381,7 @@ export const siteConfig: SiteConfig = {
       href: '#etapas',
     },
     videos: {
-      enabled: true,
+      enabled: false,
       concept:
         'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
       desktop: {
@@ -396,37 +396,37 @@ export const siteConfig: SiteConfig = {
       },
     },
     covers: {
-      desktopSrc: heroCoverDesktopImg,
+      desktopSrc: mariaPhotoUrl,
       desktopAlt:
-        'Imagem ilustrativa de Marina Duarte em mesa de atendimento nutricional iluminada por luz natural.',
-      mobileSrc: heroCoverMobileImg,
+        'Maria Klopper, nutricionista materno-infantil.',
+      mobileSrc: mariaPhotoUrl,
       mobileAlt:
-        'Retrato vertical ilustrativo de Marina Duarte em ambiente acolhedor de atendimento.',
+        'Maria Klopper, nutricionista materno-infantil.',
     },
     framing: {
-      desktopObjectPosition: '50% 45%',
-      mobileObjectPosition: '50% 35%',
+      desktopObjectPosition: '50% 20%',
+      mobileObjectPosition: '50% 25%',
     },
   },
   content: {
     areas: {
       eyebrow: 'Áreas de atuação',
-      title: 'Frentes de cuidado pensadas para diferentes momentos.',
+      title: 'Um cuidado para cada fase da infância.',
       subtitle:
-        'Selecione uma área para conhecer o foco das orientações e como o planejamento se adapta a cada demanda.',
+        'Toque em uma área para conhecer o foco do acompanhamento e como ele se adapta a cada família.',
       items: [
         {
-          id: 'nutricao-clinica',
+          id: 'introducao-alimentar',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Introdução alimentar',
           shortDescription:
-            'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
+            'O início da alimentação do bebê com segurança, no tempo certo e sem pressa.',
           details:
-            'Avaliação cuidadosa de sintomas, histórico familiar, marcadores laboratoriais e hábitos diários para estruturar orientações alimentares compatíveis com a promoção da saúde e bem-estar geral.',
+            'Sinais de prontidão, texturas, rotina das refeições e um começo sem pressa — com orientações claras para a família.',
           focusPoints: [
-            'Leitura integrada do contexto clínico e alimentar',
-            'Ajustes graduais respeitando tolerâncias individuais',
-            'Atenção à qualidade nutricional das refeições',
+            'Sinais de prontidão e o momento certo de começar',
+            'Texturas e evolução gradual das refeições',
+            'Rotina e organização das refeições do bebê',
           ],
           image: {
             src: areaClinicaImg,
@@ -435,17 +435,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'nutricao-esportiva',
+          id: 'seletividade-alimentar',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Seletividade alimentar',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'Estratégias práticas para ampliar o repertório alimentar da criança, sem batalha na hora das refeições.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'Compreensão das recusas, exposição gradual aos alimentos e estratégias para ampliar o repertório sem pressão.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Exposição gradual e sem pressão aos alimentos',
+            'Estratégias para o dia a dia e para as refeições em família',
+            'Repertório alimentar mais variado, no ritmo da criança',
           ],
           image: {
             src: areaEsportivaImg,
@@ -454,17 +454,17 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: 'organizacao-alimentar',
+          id: 'nutricao-infantil-rotina',
           number: '03',
-          title: 'Organização alimentar',
+          title: 'Nutrição infantil e rotina',
           shortDescription:
-            'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
+            'Rotina alimentar, lanches e organização da alimentação da família no dia a dia.',
           details:
-            'Construção de combinações simples, listas de equivalências e estratégias de preparo que tornam possível manter constância mesmo em semanas corridas ou viagens.',
+            'Lanches, cardápio da semana e organização prática para a rotina da família, sem rigidez.',
           focusPoints: [
-            'Listas de substituições claras para variar sem complicação',
-            'Roteiro prático para compras e pré-preparo semanal',
-            'Flexibilidade para compromissos sociais e trabalho',
+            'Lanches práticos e nutritivos para a semana',
+            'Organização do cardápio e das refeições em família',
+            'Flexibilidade para a rotina real, sem culpa',
           ],
           image: {
             src: areaOrganizacaoImg,
@@ -478,31 +478,31 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Como funciona',
       title: 'Quatro etapas que organizam todo o acompanhamento.',
       subtitle:
-        'Um processo transparente, conduzido com calma para que você entenda o porquê de cada escolha desde o início.',
+        'Um processo transparente, conduzido com calma, para que a família entenda o porquê de cada escolha desde o início.',
       items: [
         {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo pré-contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
+            'Alinhamento inicial pelo pré-contato para entender a alimentação do seu filho hoje, a rotina da família e o que mais preocupa.',
         },
         {
           step: '02',
           title: 'Consulta e compreensão da rotina',
           description:
-            'Conversa atenta sobre hábitos, horários de refeições, prática física, preferências e histórico clínico.',
+            'Conversa atenta sobre hábitos, horários das refeições, preferências, recusas e o contexto da família.',
         },
         {
           step: '03',
-          title: 'Planejamento alimentar',
+          title: 'Plano alimentar da família',
           description:
-            'Elaboração de um plano individualizado com opções factíveis, equivalências e orientações diretas ao seu dia a dia.',
+            'Elaboração de um plano viável para a realidade da sua família, com orientações diretas e ajustes ao longo do caminho.',
         },
         {
           step: '04',
           title: 'Acompanhamento e ajustes',
           description:
-            'Revisão periódica para avaliar como o plano funcionou na prática e recalibrar o que for necessário.',
+            'Retornos para acompanhar a evolução da criança e recalibrar o plano quando necessário.',
         },
       ],
     },
@@ -510,7 +510,7 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Diferenciais',
       title: 'Cuidado próximo, sem fórmulas prontas.',
       subtitle:
-        'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
+        'Cada decisão prioriza o que é viável para a sua família e respeita o momento do seu filho.',
       image: {
         src: diferenciaisImg,
         alt: 'Refeição natural colorida servida em prato de cerâmica sobre pedra clara sob luz suave.',
@@ -519,33 +519,33 @@ export const siteConfig: SiteConfig = {
       items: [
         {
           number: '01',
-          title: 'Planejamento que considera a rotina',
+          title: 'Escuta e contexto da família',
           description:
-            'Horários de deslocamento, refeições em família, treinos e preferências reais guiam a estrutura do plano desde o primeiro rascunho.',
+            'Nada de soluções prontas: o plano nasce da rotina da sua família e do momento do seu filho.',
         },
         {
           number: '02',
-          title: 'Orientações claras e aplicáveis',
+          title: 'Conhecimento aplicado',
           description:
-            'Em vez de recomendações abstratas, você recebe exemplos concretos de combinações e trocas simples para o cotidiano.',
+            'O que aparece aqui tem base técnica e é traduzido para escolhas simples no dia a dia.',
         },
         {
           number: '03',
-          title: 'Acompanhamento individualizado',
+          title: 'Plano viável',
           description:
-            'Os encontros observam como você se adapta às mudanças propostas, ajustando o caminho no ritmo possível para você.',
+            'Orientações que cabem na rotina real — sem radicalismo e sem culpa.',
         },
       ],
     },
     modalities: {
       eyebrow: 'Atendimento',
-      title: 'Presencial e online, adaptados ao seu dia.',
+      title: 'Atendimento online, de onde a sua família estiver.',
       subtitle:
-        'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
+        'Atendimento por videochamada, com a mesma escuta e atenção — para famílias de qualquer lugar.',
       items: [
         {
           id: 'presencial',
-          enabled: true,
+          enabled: false,
           label: 'Encontro em consultório',
           title: 'Atendimento presencial',
           description:
@@ -563,7 +563,7 @@ export const siteConfig: SiteConfig = {
           label: 'Videochamada de onde estiver',
           title: 'Atendimento online',
           description:
-            'Encontro por vídeo com a mesma escuta clínica e atenção à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
+            'Consulta por videochamada com a mesma escuta e atenção à rotina da família, ideal para quem busca praticidade e flexibilidade.',
           ctaLabel: 'Tenho interesse no online',
           image: {
             src: modalidadeOnlineImg,
@@ -681,7 +681,7 @@ export const siteConfig: SiteConfig = {
     },
     preContact: {
       eyebrow: 'Pré-contato',
-      title: 'Prepare seu pedido de agendamento em três passos.',
+      title: 'Prepare sua mensagem para o WhatsApp em três passos.',
       subtitle:
         'Responda às três perguntas rápidas para organizar sua mensagem antes de conversar.',
       stepTitles: [
@@ -689,17 +689,8 @@ export const siteConfig: SiteConfig = {
         'Qual modalidade você prefere?',
         'Qual é o melhor período para retorno?',
       ],
-      objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
-        'Outro objetivo',
-      ],
-      modalityOptions: [
-        'Atendimento presencial',
-        'Atendimento online',
-        'Ainda estou avaliando',
-      ],
+      objectives: ['Introdução alimentar', 'Seletividade alimentar', 'Nutrição infantil e rotina', 'Outro objetivo'],
+      modalityOptions: ['Atendimento online', 'Ainda estou avaliando'],
       periodOptions: ['Manhã', 'Tarde', 'Início da noite'],
       demoNotice:
         'Modo demonstrativo ativo: a mensagem abaixo é uma prévia ilustrativa e nenhuma informação é enviada.',
@@ -725,53 +716,53 @@ export const siteConfig: SiteConfig = {
         'Esclarecimentos diretos sobre o funcionamento da consulta, o formato online e a organização inicial.',
       items: [
         {
-          question: 'Como funciona a primeira consulta?',
+          question: 'Como funciona a primeira consulta do meu filho?',
           answer:
-            'O encontro começa com uma conversa detalhada sobre sua rotina, preferências alimentares, horários, histórico de saúde e prática de exercícios. A partir dessa escuta, construímos juntos um planejamento compatível com a sua realidade.',
+            'O encontro começa com uma conversa detalhada sobre a rotina da família, a alimentação do seu filho, preferências, recusas e horários — para entender o contexto antes de qualquer orientação.',
         },
         {
           question: 'Como acontece o atendimento online?',
           answer:
-            'A consulta é realizada por videochamada em horário reservado, com o mesmo tempo de escuta e cuidado do atendimento presencial. Todo o material de orientação é compartilhado em formato digital de fácil leitura.',
+            'A consulta é realizada por videochamada, em horário reservado, com o mesmo tempo de escuta e cuidado da consulta presencial — a família participa de onde estiver.',
         },
         {
-          question: 'Preciso seguir um cardápio fechado todos os dias?',
+          question: 'Meu filho é muito seletivo. Tem jeito?',
           answer:
-            'Não. A proposta prioriza combinações flexíveis e listas de substituições claras, para que você saiba adaptar refeições em dias atípicos, compromissos fora de casa ou variações de rotina.',
+            'Sim. A seletividade é um dos focos do atendimento, com estratégias graduais e sem pressão na hora de comer.',
         },
         {
           question: 'Como solicito o agendamento de um horário?',
           answer:
-            'Você pode usar o fluxo de pré-contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
+            'Você pode usar o fluxo de pré-contato nesta página para organizar o objetivo e abrir a conversa no WhatsApp.',
         },
       ],
     },
     finalCta: {
       eyebrow: 'Próximo passo',
-      title: 'Quer conversar sobre o seu momento e conhecer o acompanhamento?',
+      title: 'Vamos cuidar da alimentação do seu filho com leveza?',
       subtitle:
-        'Organize seu contato inicial de forma simples para alinhar modalidade e disponibilidade de agenda.',
-      ctaLabel: 'Agendar minha consulta',
+        'Agende uma conversa e receba os próximos passos no WhatsApp.',
+      ctaLabel: 'Falar no WhatsApp',
       href: '#pre-contato',
     },
   },
   contact: {
     whatsapp: {
-      number: '',
-      display: 'WhatsApp configurável para atendimento',
+      number: '353833243274',
+      display: '+353 83 324 3274',
       defaultMessage:
-        'Olá, gostaria de consultar informações sobre agendamento nutricional.',
+        'Olá, Maria! Vim pelo seu site e quero saber mais sobre o acompanhamento nutricional infantil.',
       baseUrl: '',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@mariaklopperc',
+      url: 'https://www.instagram.com/mariaklopperc/',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Atendimento online · Horários agendados',
   },
   location: {
     eyebrow: 'Localização',
@@ -818,7 +809,7 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
+    demoMode: false,
     demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
     demoActionNotices: {
       whatsapp:
@@ -841,11 +832,11 @@ export const siteConfig: SiteConfig = {
       steps: true,
       differentials: true,
       modalities: true,
-      plans: true,
+      plans: false,
       testimonials: false,
       preContact: true,
       faq: true,
-      location: true,
+      location: false,
       finalCta: true,
     },
   },
