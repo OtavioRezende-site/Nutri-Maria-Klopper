@@ -325,7 +325,7 @@ export const siteConfig: SiteConfig = {
       lead: 'Introdução alimentar, seletividade e rotina com ciência, escuta e respeito à realidade da sua família.',
       paragraphs: [
         'Nutricionista materno-infantil, especializada em Pediatria Nutricional (UFRJ) e Nutritional Therapist (NTOI, Irlanda).',
-        'Atua com introdução alimentar, seletividade alimentar, nutrição infantil e rotina alimentar da família, com atendimento online.', 'Seu trabalho é ajudar famílias a construírem uma relação leve e saudável com a comida — sem pressão, sem culpa e sem radicalismo.', 'Seu trabalho é ajudar famílias a construírem uma relação leve e saudável com a comida — sem pressão, sem culpa e sem radicalismo.',
+        'Atua com introdução alimentar, seletividade alimentar, nutrição infantil e rotina alimentar da família, com atendimento online.', 'Seu trabalho é ajudar famílias a construírem uma relação leve e saudável com a comida — sem pressão, sem culpa e sem radicalismo.',
       ],
       pillars: [
         {
